@@ -1,0 +1,48 @@
+2026-07-11 14:12:05,525 - Aria - INFO - Agente inicializado
+2026-07-11 14:12:11,963 - Aria - INFO - Usuario: ayuda
+2026-07-11 14:12:11,964 - Aria - INFO - Respuesta: 
+🆘 Comandos disponibles:
+
+⏰ FECHA Y HORA:
+  "¿Qué hora es?" → Te digo la hora y fecha actual
+
+📊 CALCULADORA:
+  "Calcula 2 + 2"
+  "Cuánto es 10 * 5"
+  O solo escribe: 100 / 2
+
+📝 NOTAS:
+  "Guarda una nota: contenido aquí"
+  "Mis notas" o "Lista de notas"
+  "Lee la nota archivo.txt"
+  "Elimina la nota archivo.txt"
+
+📋 TAREAS:
+  "Agrega la tarea: descripción"
+  "Mis tareas" o "Lista de tareas"
+  "Completa la tarea #1"
+
+🔄 CONVERTIR UNIDADES:
+  "10 km a mi"
+  "100 kg a lb"
+  "100 celsius a fahrenheit"
+  
+Unidades soportadas:
+  Longitud: km, m, cm, mm, mi (millas), ft (pies)
+  Peso: kg, g, lb (libras), oz (onzas)
+  Temperatura: c (celsius), f (fahrenheit), k (kelvin)
+
+📈 ANALIZAR TEXTO:
+  "Analiza el texto: tu texto aquí"
+  (Cuenta palabras, caracteres y palabra más frecuente)
+
+✨ FRASE INSPIRADORA:
+  "Dame una frase" o "Dame un quote"
+
+❓ AYUDA:
+  "Ayuda" → Muestra este mensaje
+
+2026-07-11 14:12:25,291 - Aria - INFO - Usuario: 1000 km a mi
+2026-07-11 14:12:25,314 - Aria - INFO - Respuesta: ✅ 1000.0 km = 621.3727 mi
+2026-07-11 14:12:42,250 - Aria - INFO - Usuario: calcula 32 + 4
+2026-07-11 14:12:42,254 - Aria - INFO - Respuesta: ✅ 32 + 4 = 36

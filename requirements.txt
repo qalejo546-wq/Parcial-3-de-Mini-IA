@@ -1,0 +1,10 @@
+# Aria - Mini IA Local
+# 
+# Sin dependencias externas - solo Python 3.8+ con librerías estándar
+# 
+# Para crear un entorno virtual y usar este archivo:
+#   python3 -m venv venv
+#   source venv/bin/activate
+#   pip install -r requirements.txt
+#
+# (No hay paquetes que instalar - el archivo existe solo por convención)

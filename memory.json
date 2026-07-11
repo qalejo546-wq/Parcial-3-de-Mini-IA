@@ -1,0 +1,41 @@
+{
+  "history": [
+    {
+      "user": "ayuda",
+      "assistant": "\n🆘 Comandos disponibles:\n\n⏰ FECHA Y HORA:\n  \"¿Qué hora es?\" → Te digo la hora y fecha actual\n\n📊 CALCULADORA:\n  \"Calcula 2 + 2\"\n  \"Cuánto es 10 * 5\"\n  O solo escribe: 100 / 2\n\n📝 NOTAS:\n  \"Guarda una nota: contenido aquí\"\n  \"Mis notas\" o \"Lista de notas\"\n  \"Lee la nota archivo.txt\"\n  \"Elimina la nota archivo.txt\"\n\n📋 TAREAS:\n  \"Agrega la tarea: descripción\"\n  \"Mis tareas\" o \"Lista de tareas\"\n  \"Completa la tarea #1\"\n\n🔄 CONVERTIR UNIDADES:\n  \"10 km a mi\"\n  \"100 kg a lb\"\n  \"100 celsius a fahrenheit\"\n  \nUnidades soportadas:\n  Longitud: km, m, cm, mm, mi (millas), ft (pies)\n  Peso: kg, g, lb (libras), oz (onzas)\n  Temperatura: c (celsius), f (fahrenheit), k (kelvin)\n\n📈 ANALIZAR TEXTO:\n  \"Analiza el texto: tu texto aquí\"\n  (Cuenta palabras, caracteres y palabra más frecuente)\n\n✨ FRASE INSPIRADORA:\n  \"Dame una frase\" o \"Dame un quote\"\n\n❓ AYUDA:\n  \"Ayuda\" → Muestra este mensaje\n",
+      "timestamp": "2026-07-11T14:12:11"
+    },
+    {
+      "user": "1000 km a mi",
+      "assistant": "✅ 1000.0 km = 621.3727 mi",
+      "timestamp": "2026-07-11T14:12:25"
+    },
+    {
+      "user": "calcula 32 + 4",
+      "assistant": "✅ 32 + 4 = 36",
+      "timestamp": "2026-07-11T14:12:42"
+    }
+  ],
+  "tasks": [],
+  "next_task_id": 1,
+  "profile": {
+    "name": null,
+    "preferences": {
+      "temp_unit": "c",
+      "length_unit": "m",
+      "weight_unit": "kg"
+    },
+    "stats": {
+      "calculate": 0,
+      "notes": 0,
+      "tasks": 0,
+      "convert": 1,
+      "analyze": 0,
+      "quotes": 0,
+      "jokes": 0,
+      "total_inputs": 3
+    },
+    "last_seen": "2026-07-11T14:12:42",
+    "sessions": 0
+  }
+}
